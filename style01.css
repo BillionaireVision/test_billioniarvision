@@ -1,0 +1,201 @@
+:root {
+  --gold: #d4af37;
+  --bg: #0b0b0d;
+  --muted: #cccccc;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 60px;
+  background-color: rgba(10, 8, 8, 0.896);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius:50px;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  margin-left: 10px;
+}
+
+.brand-name {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 26px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--gold);
+  transition: width 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+  .brand-name {
+    font-size: 18px;
+  }
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+}
+*.contact{
+    margin-right: 300px;
+}
+
+*.btn-secondary{
+margin-right: 20px;
+}
+.container {
+  display: flex;
+  background-color: rgb(255, 255, 255);
+}
+
+.container div {
+  background-color: #ffffff;
+  margin: 0px;
+  padding: 10px;
+  font-size: 15px;
+}
+.rounded{
+  height: 300px;
+  margin: 10px;
+}
+.img{
+
+  height: 400px;
+}
+/* === Billionaire Vision Footer Styling === */
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 20px;
+  border-radius: 50px;
+}
+
+.footer-title {
+  color: #d4af37; /* Gold tone */
+  font-size: 28px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-ceo {
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.footer-ceo span {
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.footer-contact a {
+  color: #d4af37;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-contact a:hover {
+  color: #fff;
+}
+
+.footer-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background-color: #d4af37;
+  color: #000;
+  padding: 12px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+}
+
+.footer-btn:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-3px);
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+  margin-top: 40px;
+}
